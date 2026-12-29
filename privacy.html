@@ -1,119 +1,34 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacybeleid – NT2 Oefenexamen</title>
-  <meta name="description" content="Privacybeleid voor de NT2 Oefenexamen extensie.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    .legal { max-width: 720px; margin: 0 auto; padding: 120px 24px 60px; }
-    .legal h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 8px; }
-    .legal .updated { color: #9ca3af; font-size: 13px; margin-bottom: 40px; font-family: 'DM Mono', monospace; }
-    .legal h2 { font-size: 20px; font-weight: 700; margin: 32px 0 12px; }
-    .legal p, .legal li { font-size: 15px; line-height: 1.7; color: #374151; }
-    .legal ul { margin: 0 0 16px 20px; }
-    .legal li { margin-bottom: 6px; }
-    .legal a { color: #7c3aed; font-weight: 600; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacybeleid | NT2 Examen</title>
+<script>{const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1;document.documentElement.dataset.b=ios?'phone':/Firefox/.test(u)?'firefox':/Android|Mobile/.test(u)?'phone':/Edg\//.test(u)?'edge':/OPR\/|Vivaldi/.test(u)||navigator.brave?'other':/Chrome\//.test(u)?'chrome':/Safari\//.test(u)?'safari':'unknown'}</script>
+<meta name="description" content="Welke gegevens de extensie NT2 Examen bewaart en wat er niet gebeurt.">
+<link rel="canonical" href="https://nt2examen.com/privacy.html">
+<link rel="alternate" hreflang="nl" href="https://nt2examen.com/privacy.html">
+<link rel="alternate" hreflang="en" href="https://nt2examen.com/en/privacy.html">
+<link rel="alternate" hreflang="tr" href="https://nt2examen.com/tr/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://nt2examen.com/privacy.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="NT2 Examen">
+<meta property="og:title" content="Privacybeleid | NT2 Examen"><meta property="og:description" content="Welke gegevens de extensie NT2 Examen bewaart en wat er niet gebeurt.">
+<meta property="og:url" content="https://nt2examen.com/privacy.html"><meta property="og:image" content="https://nt2examen.com/assets/og-nl.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4B1FA8">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-inner">
-      <div class="nav-logo">🎲 NT2 Oefenexamen</div>
-      <div class="nav-links">
-        <a href="index.html">← Terug naar de website</a>
-      </div>
-    </div>
-  </nav>
-
-  <div class="legal">
-    <h1>Privacybeleid</h1>
-    <div class="updated">Laatst bijgewerkt: 23 juli 2026</div>
-
-    <p>
-      NT2 Oefenexamen – Willekeurige Selectie ("de extensie") is gemaakt om het oefenen
-      voor het NT2 Staatsexamen makkelijker te maken. Dit beleid legt precies uit welke
-      gegevens de extensie gebruikt en — nog belangrijker — wat er níet gebeurt.
-    </p>
-
-    <h2>Wat de extensie opslaat</h2>
-    <p>De extensie slaat de volgende gegevens lokaal op via de ingebouwde opslag van je browser (<code>chrome.storage</code>):</p>
-    <ul>
-      <li>Welke opdrachten je al hebt geoefend (per programma en type), zodat je geschiedenis bijgehouden kan worden.</li>
-      <li>Je streak-teller (aantal examens totaal / deze week) en de datum van je laatste examen.</li>
-      <li>Je voorkeuren: gekozen thema (Auto/Licht/Donker) en taal.</li>
-      <li>Een tijdelijke "ongedaan maken"-snapshot van je laatst gestarte examen.</li>
-    </ul>
-    <p>
-      Deze gegevens blijven op je eigen apparaat (en synchroniseren eventueel via je
-      eigen browser-account naar je andere apparaten, op dezelfde manier als je
-      bladwijzers dat doen) — ze worden nooit naar een server van de maker of een
-      derde partij verstuurd. Er is geen backend, geen database en geen account nodig
-      om de extensie te gebruiken.
-    </p>
-
-    <h2>Wat de extensie leest</h2>
-    <p>
-      De extensie werkt alleen op <a href="https://oefenexamensnt2.nl" target="_blank">oefenexamensnt2.nl</a>
-      — dat is de enige website waar het toegang toe vraagt. Op die pagina leest het
-      script de lijst van opdrachten (titels en soorten) die de pagina zelf al toont,
-      puur om er willekeurig uit te kunnen selecteren. Er wordt niets van die website
-      gekopieerd, opgeslagen op een server, of gedeeld met iemand anders.
-    </p>
-
-    <h2>Wat de extensie niet doet</h2>
-    <ul>
-      <li>Geen analytics, tracking-pixels of gebruiksstatistieken.</li>
-      <li>Geen advertenties.</li>
-      <li>Geen verkoop of deling van gegevens met derden — er zijn simpelweg geen derden bij betrokken.</li>
-      <li>Geen toegang tot andere websites dan oefenexamensnt2.nl.</li>
-    </ul>
-
-    <h2>Rechtvaardiging van machtigingen</h2>
-    <ul>
-      <li><strong>storage</strong> — om je geschiedenis, streak en voorkeuren lokaal te bewaren.</li>
-      <li><strong>activeTab</strong> / <strong>scripting</strong> — zodat de toolbar-popup kan zien welk programma je op de website hebt geselecteerd, om de juiste voortgang te tonen.</li>
-      <li><strong>host permission voor oefenexamensnt2.nl</strong> — het enige domein waar de extensie functioneert; nergens anders wordt code uitgevoerd.</li>
-    </ul>
-
-    <h2>Wijzigingen</h2>
-    <p>
-      Als dit beleid verandert, wordt deze pagina bijgewerkt en verschijnt hierboven
-      een nieuwe datum.
-    </p>
-
-    <h2>Contact</h2>
-    <p>
-      Vragen over privacy? Neem contact op via e-mail:
-      <a href="mailto:itscappoo+extensions@gmail.com">itscappoo+extensions@gmail.com</a>.
-    </p>
-  </div>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-left">
-          <div class="footer-logo">🎲 NT2 Oefenexamen</div>
-          <div class="footer-sub">Gemaakt voor NT2-leerders die hard werken 💪</div>
-        </div>
-        <div class="footer-right">
-          <div class="footer-author">Göksel Kaan Yonar</div>
-          <a href="https://instagram.com/cappoo" target="_blank" class="footer-ig">
-            📸 @cappoo
-          </a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        © 2026 Göksel Kaan Yonar · Gratis te gebruiken · Geen data verzameld
-      </div>
-    </div>
-  </footer>
-
+<a class="skip" href="#main">Naar de inhoud</a>
+<header><div class="wrap"><a class="brand" href="./"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#fff" d="M76 16H180A52 52 0 0 1 232 68V152A52 52 0 0 1 180 204H124L76 240V204A52 52 0 0 1 24 152V68A52 52 0 0 1 76 16Z"/><circle cx="84" cy="76" r="26" fill="#4B1FA8"/><circle cx="172" cy="144" r="26" fill="#FF7A1F"/></svg>NT2 Examen</a>
+<nav aria-label="NT2 Examen"><a href="./#how">Zo werkt het</a><a href="./#exams">Examens</a><a href="./#privacy">Privacy</a><a href="./#faq">Vragen</a></nav>
+<div class="langs"><a href="privacy.html" lang="nl" hreflang="nl" aria-label="Nederlands" aria-current="true">NL</a><a href="en/privacy.html" lang="en" hreflang="en" aria-label="English">EN</a><a href="tr/privacy.html" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></div><a class="get" href="./#install">Installeren</a></div></header>
+<main id="main">
+<article class="band"><div class="doc"><h1>Privacybeleid</h1><p class="when">Laatst bijgewerkt op 29 december 2026</p><h2>In het kort</h2><p>De maker ontvangt geen gegevens van jou via de extensie. Er is geen account, geen eigen server en geen tracking.</p><h2>Wat de extensie bewaart</h2><ul><li>Welke opdrachten je hebt geoefend. Dit staat lokaal in je browser.</li><li>Je aantal examens, de datum van je laatste examen, je taal, je thema en een momentopname om je laatste examen ongedaan te maken. Staat synchronisatie aan, dan kan je browser deze gegevens via je eigen browseraccount naar je andere apparaten kopiëren.</li></ul><h2>Wat de extensie leest</h2><p>Op oefenexamensnt2.nl leest de extensie de titels en soorten van de opdrachten om er een examen uit te kiezen. Op andere websites doet de extensie niets.</p><h2>Lettertypen</h2><p>Versie 2.0.1 en ouder laden een lettertype van Google Fonts. Google ontvangt daarbij je IP-adres. Vanaf versie 2.1.0 zit het lettertype in de extensie en vervalt dit.</p><h2>Deze website</h2><p>Deze website gebruikt geen cookies of analytics. De website staat bij GitHub Pages, dat technische gegevens zoals je IP-adres kan vastleggen om de dienst veilig te houden.</p><h2>Machtigingen</h2><ul><li>storage: om je geschiedenis en instellingen te bewaren.</li><li>activeTab en scripting: om in de werkbalk te tonen welk programma je hebt gekozen.</li><li>Toegang tot oefenexamensnt2.nl: de website waar de extensie werkt.</li></ul><h2>Gegevens verwijderen</h2><p>Wis je geschiedenis in de instellingen van de extensie, of verwijder de extensie.</p><h2>Contact</h2><p>Vragen over privacy? Mail <a href="mailto:itscappoo+extensions@gmail.com">itscappoo+extensions@gmail.com</a></p></div></article>
+</main>
+<footer><div class="wrap"><div><span class="brand"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#fff" d="M76 16H180A52 52 0 0 1 232 68V152A52 52 0 0 1 180 204H124L76 240V204A52 52 0 0 1 24 152V68A52 52 0 0 1 76 16Z"/><circle cx="84" cy="76" r="26" fill="#4B1FA8"/><circle cx="172" cy="144" r="26" fill="#FF7A1F"/></svg>NT2 Examen</span><p>NT2 Examen is een onafhankelijk project en is niet verbonden aan DUO, het College voor Toetsen en Examens of oefenexamensnt2.nl.</p><p>Gemaakt door <a href="https://instagram.com/cappoo" rel="noopener">Göksel Kaan Yonar</a></p></div>
+<ul><li><a href="privacy.html">Privacy</a></li><li><a href="help.html">Hulp</a></li></ul></div></footer>
 </body>
 </html>

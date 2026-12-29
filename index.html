@@ -1,218 +1,61 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NT2 Oefenexamen – Willekeurige Selectie</title>
-  <meta name="description" content="Oefen automatisch voor het NT2 Staatsexamen met een willekeurige selectie van opdrachten — precies zoals een echt examen.">
-  <meta property="og:title" content="NT2 Oefenexamen – Willekeurige Selectie">
-  <meta property="og:description" content="Eén klik, willekeurig examen, klaar voor de oefening. Gratis Chrome & Firefox extensie.">
-  <meta property="og:url" content="https://itscappoo.github.io/nt2-examen">
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NT2 Examen: willekeurig oefenexamen voor het Staatsexamen NT2</title>
+<script>{const u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1;document.documentElement.dataset.b=ios?'phone':/Firefox/.test(u)?'firefox':/Android|Mobile/.test(u)?'phone':/Edg\//.test(u)?'edge':/OPR\/|Vivaldi/.test(u)||navigator.brave?'other':/Chrome\//.test(u)?'chrome':/Safari\//.test(u)?'safari':'unknown'}</script>
+<meta name="description" content="Gratis extensie voor Chrome en Firefox die op oefenexamensnt2.nl een willekeurig oefenexamen Spreken of Schrijven voor je samenstelt.">
+<link rel="canonical" href="https://nt2examen.com/">
+<link rel="alternate" hreflang="nl" href="https://nt2examen.com/">
+<link rel="alternate" hreflang="en" href="https://nt2examen.com/en/">
+<link rel="alternate" hreflang="tr" href="https://nt2examen.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://nt2examen.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="NT2 Examen">
+<meta property="og:title" content="NT2 Examen: willekeurig oefenexamen voor het Staatsexamen NT2"><meta property="og:description" content="Gratis extensie voor Chrome en Firefox die op oefenexamensnt2.nl een willekeurig oefenexamen Spreken of Schrijven voor je samenstelt.">
+<meta property="og:url" content="https://nt2examen.com/"><meta property="og:image" content="https://nt2examen.com/assets/og-nl.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4B1FA8">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="icon" href="assets/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-inner">
-      <div class="nav-logo">🎲 NT2 Oefenexamen</div>
-      <div class="nav-links">
-        <a href="#features">Functies</a>
-        <a href="#structure">Examenstructuur</a>
-        <a href="#install">Installeren</a>
-        <a href="https://instagram.com/cappoo" target="_blank">@cappoo</a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-inner">
-      <div class="hero-badge">🆓 Gratis · Chrome · Firefox</div>
-      <h1>Oefen voor het<br><span class="gradient-text">NT2 Staatsexamen</span><br>zoals het echt is</h1>
-      <p class="hero-sub">
-        Eén klik en je hebt een willekeurig oefenexamen klaarstaan — precies de juiste aantallen
-        per type, precies zoals het echte examen. Geen handmatig zoeken meer.
-      </p>
-      <div class="hero-btns">
-        <a href="https://chromewebstore.google.com/detail/nhfcbkcmkdldoafpccnabmoojhkliioh" target="_blank" class="btn btn-primary">
-          <img src="https://www.google.com/chrome/static/images/chrome-logo.svg" width="20" alt="Chrome"> Installeer voor Chrome
-        </a>
-        <a href="https://addons.mozilla.org/nl/firefox/addon/nt2-oefenexamen" target="_blank" class="btn btn-secondary">
-          🦊 Installeer voor Firefox
-        </a>
-      </div>
-      <div class="hero-note">Werkt op <a href="https://oefenexamensnt2.nl" target="_blank">oefenexamensnt2.nl</a></div>
-    </div>
-
-    <!-- Floating mockup -->
-    <div class="hero-mockup">
-      <div class="mockup-card">
-        <div class="mockup-header">
-          <span class="mockup-title">🎯 Jouw willekeurig examen</span>
-          <span class="mockup-sub">Programma II Spreken (B2) · 13 opdrachten</span>
-        </div>
-        <div class="mockup-stats">
-          <div class="stat"><div class="stat-num">4</div><div class="stat-lbl">Kort</div></div>
-          <div class="stat-sep"></div>
-          <div class="stat"><div class="stat-num">8</div><div class="stat-lbl">Middellang</div></div>
-          <div class="stat-sep"></div>
-          <div class="stat"><div class="stat-num">1</div><div class="stat-lbl">Lang</div></div>
-          <div class="stat-sep"></div>
-          <div class="stat"><div class="stat-num">~6:20</div><div class="stat-lbl">Spreektijd</div></div>
-        </div>
-        <div class="mockup-group">
-          <div class="mockup-badge" style="background:#2563eb">● Kort</div>
-          <div class="mockup-items">
-            <div class="mockup-item">01 Weekenddienst <span class="done-badge">✓ Gedaan</span> <span class="pg">p.1</span></div>
-            <div class="mockup-item">02 Aannemen stagiair <span class="pg">p.1</span></div>
-            <div class="mockup-item">03 Weinig bezoekers <span class="pg">p.2</span></div>
-          </div>
-        </div>
-        <div class="mockup-btn">▶ Start examen</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FEATURES -->
-  <section class="features" id="features">
-    <div class="container">
-      <div class="section-label">Functies</div>
-      <h2>Alles wat je nodig hebt om<br>effectief te oefenen</h2>
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon">🎲</div>
-          <h3>Willekeurige selectie</h3>
-          <p>Automatisch de juiste aantallen per type, exact zoals het officiële examen. Nooit meer handmatig zoeken.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">➕</div>
-          <h3>Aanpasbare aantallen</h3>
-          <p>Gebruik + en − knoppen om het aantal opdrachten per type aan te passen aan jouw oefendoel.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📊</div>
-          <h3>Geschiedenis bijhouden</h3>
-          <p>Gedane opdrachten krijgen een ✓ badge. Nieuwe opdrachten worden altijd als eerste geselecteerd.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔄</div>
-          <h3>Sync over apparaten</h3>
-          <p>Je voortgang synchroniseert automatisch naar al je apparaten via je Chrome-account.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">↩</div>
-          <h3>Ongedaan maken</h3>
-          <p>Per ongeluk de verkeerde set gestart? Maak het laatste examen ongedaan met één klik.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🎉</div>
-          <h3>Voortgangsfeest</h3>
-          <p>Alle opdrachten gedaan? Je krijgt confetti en een felicitatiebericht. Verdiend!</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXAM STRUCTURE -->
-  <section class="structure" id="structure">
-    <div class="container">
-      <div class="section-label">Examenstructuur</div>
-      <h2>Officiële NT2 examenstructuur</h2>
-      <p class="section-sub">De extensie gebruikt de officiële aantallen van het Staatsexamen NT2.</p>
-      <div class="structure-grid">
-        <div class="structure-card">
-          <div class="structure-badge" style="background:#0891b2">B2 Spreken</div>
-          <div class="structure-items">
-            <div class="structure-item"><span class="count">4×</span> Korte spreekopdracht</div>
-            <div class="structure-item"><span class="count">8×</span> Middellange spreekopdracht</div>
-            <div class="structure-item"><span class="count">1×</span> Lange spreekopdracht</div>
-          </div>
-        </div>
-        <div class="structure-card">
-          <div class="structure-badge" style="background:#2563eb">B1 Spreken</div>
-          <div class="structure-items">
-            <div class="structure-item"><span class="count">8×</span> Korte spreekopdracht</div>
-            <div class="structure-item"><span class="count">8×</span> Middellange spreekopdracht</div>
-          </div>
-        </div>
-        <div class="structure-card">
-          <div class="structure-badge" style="background:#059669">B2 Schrijven</div>
-          <div class="structure-items">
-            <div class="structure-item"><span class="count">8×</span> Zinstaak</div>
-            <div class="structure-item"><span class="count">2×</span> Korte schrijftaak</div>
-            <div class="structure-item"><span class="count">2×</span> Middellange schrijftaak</div>
-          </div>
-        </div>
-        <div class="structure-card">
-          <div class="structure-badge" style="background:#7c3aed">B1 Schrijven</div>
-          <div class="structure-items">
-            <div class="structure-item"><span class="count">8×</span> Zinstaak</div>
-            <div class="structure-item"><span class="count">2×</span> Deelschrijftaak</div>
-            <div class="structure-item"><span class="count">2×</span> Korte schrijftaak</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW TO INSTALL -->
-  <section class="install" id="install">
-    <div class="container">
-      <div class="section-label">Installeren</div>
-      <h2>In 3 stappen klaar</h2>
-      <div class="steps-row">
-        <div class="step">
-          <div class="step-num">1</div>
-          <h3>Installeer de extensie</h3>
-          <p>Klik op de knop hieronder voor Chrome of Firefox. Gratis, geen account nodig.</p>
-        </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <h3>Ga naar de oefenwebsite</h3>
-          <p>Open <a href="https://oefenexamensnt2.nl" target="_blank">oefenexamensnt2.nl</a>, selecteer een programma en klik Zoek.</p>
-        </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <h3>Klik 🎲 en oefen!</h3>
-          <p>De paarse knop rechtsonder opent je willekeurig examen. Klik Start en ga!</p>
-        </div>
-      </div>
-      <div class="install-btns">
-        <a href="https://chromewebstore.google.com/detail/nhfcbkcmkdldoafpccnabmoojhkliioh" target="_blank" class="btn btn-primary btn-lg">
-          <img src="https://www.google.com/chrome/static/images/chrome-logo.svg" width="22" alt="Chrome"> Installeer voor Chrome
-        </a>
-        <a href="https://addons.mozilla.org/nl/firefox/addon/nt2-oefenexamen" target="_blank" class="btn btn-secondary btn-lg">
-          🦊 Installeer voor Firefox
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-left">
-          <div class="footer-logo">🎲 NT2 Oefenexamen</div>
-          <div class="footer-sub">Gemaakt voor NT2-leerders die hard werken 💪</div>
-        </div>
-        <div class="footer-right">
-          <div class="footer-author">Göksel Kaan Yonar</div>
-          <a href="https://instagram.com/cappoo" target="_blank" class="footer-ig">
-            📸 @cappoo
-          </a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        © 2026 Göksel Kaan Yonar · Gratis te gebruiken · Geen data verzameld · <a href="privacy.html" style="color:inherit;text-decoration:underline;">Privacybeleid</a>
-      </div>
-    </div>
-  </footer>
-
+<a class="skip" href="#main">Naar de inhoud</a>
+<header><div class="wrap"><a class="brand" href="#main"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#fff" d="M76 16H180A52 52 0 0 1 232 68V152A52 52 0 0 1 180 204H124L76 240V204A52 52 0 0 1 24 152V68A52 52 0 0 1 76 16Z"/><circle cx="84" cy="76" r="26" fill="#4B1FA8"/><circle cx="172" cy="144" r="26" fill="#FF7A1F"/></svg>NT2 Examen</a>
+<nav aria-label="NT2 Examen"><a href="#how">Zo werkt het</a><a href="#exams">Examens</a><a href="#privacy">Privacy</a><a href="#faq">Vragen</a></nav>
+<div class="langs"><a href="./" lang="nl" hreflang="nl" aria-label="Nederlands" aria-current="true">NL</a><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></div><a class="get" href="#install">Installeren</a></div></header>
+<main id="main">
+<section class="band hero"><div class="wrap"><h1>Eén klik, een nieuw NT2-oefenexamen</h1><p>Oefen Spreken en Schrijven op oefenexamensnt2.nl zonder zelf opdrachten uit te zoeken. De extensie kiest ze willekeurig en vinkt ze voor je aan.</p><div class="get-it"><div class="btns"><a class="btn alt cr" href="https://chromewebstore.google.com/detail/nhfcbkcmkdldoafpccnabmoojhkliioh" target="_blank" rel="noopener"><img src="assets/chrome.png" width="28" height="28" alt=""><span>Toevoegen aan Chrome</span></a><a class="btn alt ff" href="https://addons.mozilla.org/nl/firefox/addon/nt2-oefenexamen/" target="_blank" rel="noopener"><img src="assets/firefox.png" width="28" height="28" alt=""><span>Toevoegen aan Firefox</span></a></div><div class="nope"><p class="on-phone">De extensie werkt op een computer. Stuur de link naar jezelf en open hem daar in Chrome, Edge of Firefox.</p><p class="on-safari">Safari wordt niet ondersteund. Open deze pagina in Chrome, Edge of Firefox.</p><button type="button" class="btn alt send">Link kopiëren</button></div></div><p class="small">Gratis, zonder account, in 11 talen</p></div></section>
+<div class="stage"><figure class="win"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>oefenexamensnt2.nl</span></div><div class="view"><img class="pg" src="assets/list-nl.webp" width="1800" height="1110" alt="De extensie op een pagina met oefenopdrachten, met een willekeurig examen van 13 opdrachten"><div class="ov"><img src="assets/exam-nl.webp" width="720" height="1456" alt=""></div></div></figure><p class="note">De schermafbeeldingen tonen de vernieuwde versie met zelfbedachte opdrachten.</p></div>
+<section class="band" id="how"><div class="wrap"><h2>Van lijst naar examen in drie stappen</h2><ol class="steps"><li><figure class="shot"><img src="assets/pick-nl.webp" width="925" height="880" alt="Lijst met opdrachten, een deel met het label Gedaan, en rechtsonder de knop Willekeurig examen" loading="lazy"></figure><h3>Kies je programma</h3><p>Open oefenexamensnt2.nl, kies je programma en klik op Zoek. De extensie leest de hele lijst en markeert wat je al hebt geoefend.</p></li><li><figure class="shot"><img src="assets/exam-nl.webp" width="720" height="1456" alt="Venster met een willekeurig samengesteld examen B2 Spreken van 13 opdrachten" loading="lazy"></figure><h3>Bekijk je examen</h3><p>Klik op Willekeurig examen. Je ziet de opdrachten per soort en, bij Spreken, de totale spreektijd. Niet tevreden? Trek een nieuwe set.</p></li><li><figure class="shot"><img src="assets/popup-nl.webp" width="640" height="822" alt="Overzicht in de werkbalk met de voortgang per examen" loading="lazy"></figure><h3>Start en volg je voortgang</h3><p>De extensie vinkt alles voor je aan. In de werkbalk zie je per examen hoeveel van de opdrachten je al hebt gedaan.</p></li></ol></div></section>
+<section class="band lil" id="exams"><div class="wrap try"><div><h2>Probeer hoe het voelt</h2><p class="lead">Kies een examen en trek een nieuwe set. De extensie doet hetzelfde met de echte opdrachten, en onthoudt wat je al hebt gedaan.</p></div>
+<div class="demo"><div class="tabs" role="group" aria-label="Kies een examen"><button type="button" id="tab-b1s" data-i="0" aria-pressed="false">B1 Spreken</button><button type="button" id="tab-b2s" data-i="1" aria-pressed="true">B2 Spreken</button><button type="button" id="tab-b1w" data-i="2" aria-pressed="false">B1 Schrijven</button><button type="button" id="tab-b2w" data-i="3" aria-pressed="false">B2 Schrijven</button></div>
+<div class="pool" id="pool" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><ul class="key" id="key" aria-live="polite"><li style="--c:#4B1FA8"><span><b>4</b> kort</span></li><li style="--c:#FF7A1F"><span><b>8</b> middellang</span></li><li style="--c:#0E9384"><span><b>1</b> lang</span></li></ul>
+<button type="button" class="btn" id="roll">Nieuw examen</button><small>Voorbeeld: elke stip is een opdracht, de gekleurde zijn gekozen.</small></div></div></section>
+<section class="band"><div class="wrap"><h2>Gemaakt om vaak te gebruiken</h2><div class="feat"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><h3>Eerst wat nieuw is</h3><p>Opdrachten die je nog niet hebt gedaan, komen altijd als eerste aan de beurt.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h9a6 6 0 0 1 0 12h-3"/></svg><h3>Ongedaan maken</h3><p>Per ongeluk een examen gestart? Haal het laatste examen weer uit je geschiedenis.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><h3>Lijst kopiëren</h3><p>Kopieer je selectie en deel hem met je docent of taalmaatje.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8 6 6 0 0 1-8-8z"/></svg><h3>Licht en donker</h3><p>Volgt je systeem, of kies zelf een vast thema.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v11H3zM7 11h.01M12 11h.01M17 11h.01M8 15h8"/></svg><h3>Sneltoetsen</h3><p>Start met Enter, trek een nieuwe set met R en sluit met Esc.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V5M4 5h13l-3 4 3 4H4"/></svg><h3>Rondleiding</h3><p>De eerste keer wijst de extensie je stap voor stap de weg.</p></div></div>
+<h3 style="margin-top:64px">De extensie spreekt 11 talen</h3><ul class="words" style="margin-top:18px"><li lang="nl">Nederlands</li><li lang="en">English</li><li lang="tr">Türkçe</li><li lang="ar">العربية</li><li lang="es">Español</li><li lang="ko">한국어</li><li lang="fa">فارسی</li><li lang="uk">Українська</li><li lang="pl">Polski</li><li lang="ti">ትግርኛ</li><li lang="so">Soomaali</li></ul></div></section>
+<section class="band priv" id="privacy"><div class="wrap"><div><h2>Je oefengeschiedenis blijft van jou</h2><p>De extensie werkt alleen op oefenexamensnt2.nl. Er is geen server waar je gegevens naartoe gaan.</p><p><a href="privacy.html">Lees het privacybeleid</a></p></div><ul><li>Geen account</li><li>Geen tracking of advertenties</li><li>Geschiedenis staat in je eigen browser</li></ul></div></section>
+<section class="band lil" id="why"><div class="wrap why"><h2>Waarom ik dit heb gemaakt</h2><div><p>Hoi, ik ben Kaan. Toen ik Nederlands leerde, merkte ik hoe lastig het is om zelf een examen samen te stellen uit willekeurige opdrachten. Bijhouden welke ik al had gedaan, daarna weer nieuwe kiezen om te oefenen en ook nog op de volgorde letten: het kostte me veel energie.</p><p>Toen dacht ik: waarom maak ik geen extensie waar ik mezelf én mijn vrienden mee help?</p><p>De extensie is nu helemaal gratis. Ik hoop dat Nederlands leren er ook voor jou makkelijker door wordt.</p><p class="sign"><b>Kaan</b><span>Maker van NT2 Examen</span></p></div></div></section>
+<section class="band" id="faq"><div class="wrap faq"><h2>Veelgestelde vragen</h2><div><details open><summary>Is dit een officiële extensie?</summary><p>Nee. NT2 Examen is een onafhankelijk hulpmiddel en hoort niet bij DUO, het College voor Toetsen en Examens of oefenexamensnt2.nl.</p></details><details><summary>In welke browsers werkt het?</summary><p>De extensie staat in de stores van Chrome en Firefox. Edge, Brave en Opera kunnen de Chrome-versie gebruiken. Safari wordt niet ondersteund.</p></details><details><summary>Kost het iets?</summary><p>Nee, de extensie is gratis en je hebt geen account nodig.</p></details><details><summary>Kan ik ook Lezen en Luisteren oefenen?</summary><p>Nee, de extensie ondersteunt Spreken en Schrijven op niveau B1 en B2.</p></details><details><summary>Kan ik op een andere computer verder?</summary><p>Instellingen zoals taal en thema kunnen via je browseraccount meegaan. Je oefengeschiedenis blijft in de browser waarin je oefent.</p></details><details><summary>Wat gebeurt er als ik alles heb gedaan?</summary><p>Dan begint de extensie opnieuw met opdrachten die je al kent. Je kunt je geschiedenis ook wissen.</p></details></div></div></section>
+<section class="band cta" id="install"><div class="wrap"><h2>Klaar voor je volgende oefenexamen?</h2><div class="get-it"><div class="btns"><a class="btn alt cr" href="https://chromewebstore.google.com/detail/nhfcbkcmkdldoafpccnabmoojhkliioh" target="_blank" rel="noopener"><img src="assets/chrome.png" width="28" height="28" alt=""><span>Toevoegen aan Chrome</span></a><a class="btn alt ff" href="https://addons.mozilla.org/nl/firefox/addon/nt2-oefenexamen/" target="_blank" rel="noopener"><img src="assets/firefox.png" width="28" height="28" alt=""><span>Toevoegen aan Firefox</span></a></div><div class="nope"><p class="on-phone">De extensie werkt op een computer. Stuur de link naar jezelf en open hem daar in Chrome, Edge of Firefox.</p><p class="on-safari">Safari wordt niet ondersteund. Open deze pagina in Chrome, Edge of Firefox.</p><button type="button" class="btn alt send">Link kopiëren</button></div></div></div></section>
+</main>
+<footer><div class="wrap"><div><span class="brand"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="#fff" d="M76 16H180A52 52 0 0 1 232 68V152A52 52 0 0 1 180 204H124L76 240V204A52 52 0 0 1 24 152V68A52 52 0 0 1 76 16Z"/><circle cx="84" cy="76" r="26" fill="#4B1FA8"/><circle cx="172" cy="144" r="26" fill="#FF7A1F"/></svg>NT2 Examen</span><p>NT2 Examen is een onafhankelijk project en is niet verbonden aan DUO, het College voor Toetsen en Examens of oefenexamensnt2.nl.</p><p>Gemaakt door <a href="https://instagram.com/cappoo" rel="noopener">Göksel Kaan Yonar</a></p></div>
+<ul><li><a href="privacy.html">Privacy</a></li><li><a href="help.html">Hulp</a></li></ul></div></footer>
+<dialog id="next" aria-labelledby="next-h"><h2 id="next-h">Nog even dit</h2><ol><li id="next-1"></li><li>Bevestig in het venster dat je browser toont.</li><li>Open de oefensite en klik op Willekeurig examen.</li></ol><a class="btn go" href="https://oefenexamensnt2.nl/" target="_blank" rel="noopener">Open oefenexamensnt2.nl</a><p><a id="again" target="_blank" rel="noopener">Opent de store niet? Klik hier</a></p><form method="dialog"><button class="x" aria-label="Sluiten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form></dialog>
+<script>
+{const I={"c":"Klik in de Chrome Web Store op de blauwe knop om de extensie toe te voegen.","e":"Klik in de Chrome Web Store op de blauwe knop. Vraagt Edge of je extensies uit andere stores toestaat? Sta dat dan eerst toe.","f":"Klik op de pagina van Firefox op de blauwe knop om de extensie toe te voegen.","edge":"Toevoegen aan Edge","other":"Extensie toevoegen","share":"Link delen","copied":"Link gekopieerd"},b=document.documentElement.dataset.b,all=q=>document.querySelectorAll(q),box=document.getElementById('next');
+if(b==='firefox')all('.ff').forEach(a=>a.parentNode.prepend(a));
+if(b==='edge')all('.cr').forEach(a=>{a.querySelector('img').src='assets/edge.png';a.querySelector('span').textContent=I.edge});
+if(b==='other')all('.cr span').forEach(s=>s.textContent=I.other);
+all('.cr,.ff').forEach(a=>a.addEventListener('click',()=>{document.getElementById('next-1').textContent=a.classList.contains('ff')?I.f:b==='edge'?I.e:I.c;document.getElementById('again').href=a.href;box.showModal()}));
+box.addEventListener('click',e=>{if(e.target===box)box.close()});
+const url=location.origin+location.pathname;all('.send').forEach(s=>{if(navigator.share&&b==='phone')s.textContent=I.share;s.onclick=()=>navigator.share&&b==='phone'?navigator.share({title:document.title,url}).catch(()=>{}):navigator.clipboard.writeText(url).then(()=>s.textContent=I.copied).catch(()=>{prompt('',url)})})}
+</script><script>
+{const D=[[["kort",8,"#4B1FA8"],["middellang",8,"#FF7A1F"]],[["kort",4,"#4B1FA8"],["middellang",8,"#FF7A1F"],["lang",1,"#0E9384"]],[["zinstaken",8,"#4B1FA8"],["deelschrijftaken",2,"#FF7A1F"],["korte schrijftaken",2,"#0E9384"]],[["zinstaken",8,"#4B1FA8"],["korte schrijftaken",2,"#FF7A1F"],["middellange schrijftaken",2,"#0E9384"]]],dots=[...document.querySelectorAll('#pool i')],key=document.getElementById('key'),tabs=[...document.querySelectorAll('.tabs button')];let cur=1;
+const roll=()=>{const free=dots.map((_,i)=>i);dots.forEach(d=>{d.className='';d.style.removeProperty('--c')});for(const [,n,c] of D[cur])for(let k=0;k<n;k++){const d=dots[free.splice(Math.random()*free.length|0,1)[0]];d.style.setProperty('--c',c);d.className='on'}};
+const show=()=>{tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===cur));key.innerHTML=D[cur].map(([t,n,c])=>'<li style="--c:'+c+'"><span><b>'+n+'</b> '+t+'</span></li>').join('');roll()};
+tabs.forEach(b=>b.onclick=()=>{cur=+b.dataset.i;show()});document.getElementById('roll').onclick=roll;show()}
+</script>
 </body>
 </html>
